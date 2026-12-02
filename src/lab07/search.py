@@ -32,7 +32,7 @@ def binary_search(sorted_nums, x) -> int:
         else: 
             lo = mid + 1
     return -1 
-
+ 
 
 def two_sum_brute(nums, target) -> tuple[int, int] | None:
     """
@@ -68,4 +68,3 @@ def two_sum_fast(nums: list[int], target: int) -> tuple[int, int] | None:
         seen[current] = i
 
     return None
-

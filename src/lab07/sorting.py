@@ -12,7 +12,6 @@ def bubble_sort(nums: list[int]) -> list[int]:
     n = len(result)
     for i in range(n):
         swapped = False
-
         for j in range(0, n - i - 1):
             if result[j] > result[j + 1]:
                 result[j], result[j + 1] = result[j + 1], result[j]
